@@ -22,7 +22,7 @@ RECIPE = (
     "4 g fine salt, 130 ml warm whole milk (40\u00b0C), 1 egg, 35 g brown "
     "butter, cooled; 500 ml neutral oil, for frying.\n"
     "Glaze: 120 g icing sugar, 25 ml strong espresso, 15 g brown butter, "
-    "1 pinch salt; 20 g dark chocolate, shaved.\n"
+    "1 g fine salt; 20 g dark chocolate, shaved.\n"
     "\n"
     "1. Whisk flour, yeast, sugar and salt. Add milk and egg; "
     "knead 8 minutes until smooth.\n"
@@ -34,10 +34,9 @@ RECIPE = (
     "golden; drain 2 minutes on a rack.\n"
     "5. Whisk glaze until it ribbons; dip each warm donut halfway, "
     "hold 3 seconds, then scatter chocolate.\n"
-    "Best within 2 hours, while the glaze is still soft and the crumb "
-    "still warm.\n"
-    "Serve the same hour: the donut that waited for no one \u2014 and the "
-    "glaze that waited for it."
+    "Serve the same hour, while the glaze is still soft and the crumb "
+    "still warm: the donut that waited for no one \u2014 and the glaze "
+    "that waited for it."
 )
 
 
